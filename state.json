@@ -220,15 +220,6 @@
  "friends": [
   204862419
  ],
- "verdicts": [
-  {
-   "mid": 9131099720,
-   "msg": 234,
-   "tries": 7,
-   "ps": 2,
-   "rw": true,
-   "dur": 2174
-  }
- ],
+ "verdicts": [],
  "pending": "behavior"
 }
