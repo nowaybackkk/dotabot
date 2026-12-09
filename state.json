@@ -3,8 +3,8 @@
  "account_id": 190242643,
  "mmr": 5541,
  "behavior": 2507,
- "last_match_id": 9116492241,
- "games_since_check": 6,
+ "last_match_id": 9131099720,
+ "games_since_check": 7,
  "total_games": 22,
  "wins": 9,
  "offset": 333341563,
@@ -220,6 +220,15 @@
  "friends": [
   204862419
  ],
- "verdicts": [],
+ "verdicts": [
+  {
+   "mid": 9131099720,
+   "msg": 234,
+   "tries": 1,
+   "ps": 2,
+   "rw": true,
+   "dur": 2174
+  }
+ ],
  "pending": "behavior"
 }
